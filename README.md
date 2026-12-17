@@ -14,15 +14,15 @@ Dataset yang digunakan adalah dataset sintetis dari petunjuk praktikum, bukan fo
 
 ## Isi portofolio
 
-| Folder   | Topik                                                        | Berkas utama                                                                                   |
-| -------- | ------------------------------------------------------------ | ---------------------------------------------------------------------------------------------- |
+| Folder | Topik | Berkas utama |
+| --- | --- | --- |
 | `P1-P4/` | Lingkungan, citra warna, histogram, penapisan, dan praproses | Notebook B1–B5, laporan, slide evaluasi, lembar hitung manual, ZIP notebook, dan ZIP hasil+src |
-| `P5-P6/` | Deteksi tepi dan morfologi                                   | `P5_tepi.ipynb`, `P6_morfologi.ipynb`, laporan P5–P6, dan ZIP kode                             |
-| `P7/`    | Segmentasi                                                   | Notebook segmentasi dan ZIP kode                                                               |
-| `P9/`    | Ekstraksi fitur                                              | Notebook fitur dan ZIP kode                                                                    |
-| `P10/`   | Transformasi geometri dan pencocokan                         | Notebook geometri dan ZIP kode                                                                 |
-| `P11/`   | Klasifikasi KNN dan SVM                                      | Notebook klasifikasi dan ZIP kode                                                              |
-| `P12/`   | CNN dan transfer learning                                    | Notebook CNN dan ZIP kode                                                                      |
+| `P5-P6/` | Deteksi tepi dan morfologi | `P5_tepi.ipynb`, `P6_morfologi.ipynb`, laporan P5–P6, dan ZIP kode |
+| `P7/` | Segmentasi | Notebook segmentasi dan ZIP kode |
+| `P9/` | Ekstraksi fitur | Notebook fitur dan ZIP kode |
+| `P10/` | Transformasi geometri dan pencocokan | Notebook geometri dan ZIP kode |
+| `P11/` | Klasifikasi KNN dan SVM | Notebook klasifikasi dan ZIP kode |
+| `P12/` | CNN dan transfer learning | Notebook CNN dan ZIP kode |
 
 Semua notebook P5–P12 sudah dijalankan dari awal tanpa galat dengan identitas dan SEED di atas, serta TUGAS dan Jawaban Analisis terisi.
 
@@ -61,6 +61,7 @@ SIMUTEH-2330511027/
 ├── P12/
 │   ├── Praktikum_P12_CNN_SIMUTEH.ipynb
 │   └── Kode_P12_2330511027.zip
+├── requirements.txt
 └── README.md
 ```
 
@@ -80,14 +81,12 @@ Disarankan menggunakan Python 3.11 atau lebih baru. Notebook pada tiap folder su
    pip install -r requirements.txt
    ```
 
-   Berkas `requirements.txt` tersedia di dalam `Kode_P5-P6_2330511027.zip`.
-
+   Berkas `requirements.txt` tersedia di root repository dan di dalam `Kode_P5-P6_2330511027.zip`.
 3. Buat dataset sintetis dengan SEED 1027:
 
    ```powershell
    python src/buat_dataset_sintetis.py
    ```
-
 4. Buka notebook pertemuan yang diinginkan di JupyterLab dan jalankan dari awal dengan `Kernel > Restart Kernel and Run All Cells`. Untuk P1–P4, jalankan notebook B1 sampai B5 secara berurutan.
 
 Jangan mengubah nilai `SEED = 1027` untuk pengumpulan tugas ini, karena hasil numerik portofolio diperoleh dari dataset dengan SEED tersebut.
@@ -134,8 +133,18 @@ Jangan mengubah nilai `SEED = 1027` untuk pengumpulan tugas ini, karena hasil nu
 
 Angka waktu komputasi dapat berubah menurut perangkat dan beban sistem. Semua hasil perlu diperiksa kembali setelah notebook dijalankan di komputer sendiri.
 
+## Berkas pendamping
+
+- Laporan P1–P4: [PDF](P1-P4/Laporan_EvalP1-4_2330511027_ADRIANA_SYAHBAN.pdf)
+- Slide evaluasi P1–P4: [PowerPoint](P1-P4/Slide_EvalP1-4_2330511027.pptx)
+- Lembar hitung manual P1–P4: [PDF](P1-P4/Lembar_Hitung_Manual_2330511027.pdf)
+- Laporan P5–P6: [PDF](P5-P6/Laporan_P5-P6_2330511027_ADRIANA_SYAHBAN.pdf)
+
 ## Penggunaan AI, keterbatasan, dan keterangan kejujuran
 
 - AI digunakan sebagai alat bantu dalam pengembangan kode, pemeriksaan eksperimen, dan penyusunan dokumentasi. Hasil numerik diperoleh dari eksekusi dataset dengan SEED 1027, dan mahasiswa bertanggung jawab memahami kode serta hasilnya.
+- Slide presentasi P5–P6 belum dibuat; laporan P5–P6 berbentuk ringkas.
+- Lembar hitung P5–P6 tersedia dalam bentuk markdown lengkap di notebook, bukan tulis tangan.
+- Tag versi terakhir repository ini adalah `v0.8-cnn`.
 - Catatan versi repository: gambar output notebook dikompresi dan berkas model `.keras` P12 (21 MB) tidak disertakan demi batas unggah web GitHub; kode, notebook ter-run, laporan, slide, dan hasil numerik tetap sama dengan versi portofolio lengkap.
 - Dataset bersifat sintetis, sehingga hasil portofolio ini tidak dapat dianggap sebagai bukti kinerja alat penyortiran atau diagnosis penyakit teh di lapangan.
